@@ -58,7 +58,7 @@
 ```
 
 - STEP 4 の apply の最後の行：`Apply complete! Resources: 36 added, 0 changed, 0 destroyed.`
-- STEP 4 の `cloudfront_distribution_id`：``
+- STEP 4 の `cloudfront_distribution_id`：`E3B7NRWRXEAM30`
 - STEP 5 のログイン前の API の結果（`curl` の 1 行目）：`HTTP/2 401`
 - STEP 5 の Lambda のログ（STEP 5 の手順 7 のコマンドで表示された行）：
 
